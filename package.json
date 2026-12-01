@@ -1,0 +1,12 @@
+{
+  "name": "kuri",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Kuri — LMS komunitas belajar bikin video, aplikasi, website, dan game pakai AI (PWA) di atas tampilan Kura. Vercel Functions buat login kode email, konten, karya, chat, dan upload.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "sync-kura": "node tools/sync-kura.mjs" },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
+}

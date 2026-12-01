@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141414">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Kuri">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="Kuri — belajar bikin video, aplikasi, website, dan game pakai AI, bareng komunitas.">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="lms.css">
+  <link rel="preload" href="fonts/zen-maru-gothic-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="modulepreload" href="js/app.js">
+  <link rel="modulepreload" href="js/core.js">
+  <link rel="modulepreload" href="js/i18n.js">
+  <link rel="modulepreload" href="js/sakuga-kit.js">
+  <link rel="modulepreload" href="js/sakuga-extra.js">
+  <link rel="modulepreload" href="js/design.js">
+  <link rel="modulepreload" href="js/design/character.js">
+  <link rel="modulepreload" href="js/lms/config.js">
+  <link rel="modulepreload" href="js/lms/api.js">
+  <link rel="modulepreload" href="js/lms/store.js">
+  <link rel="modulepreload" href="js/lms/home.js">
+  <link rel="modulepreload" href="js/lms/kelas.js">
+  <link rel="modulepreload" href="js/lms/lab.js">
+  <link rel="modulepreload" href="js/lms/karya.js">
+  <link rel="modulepreload" href="js/lms/admin.js">
+  <title>Kuri</title>
+</head>
+<body>
+  <main id="app"></main>
+  <div id="sheet"></div>
+  <nav id="tabs" class="tabs" hidden></nav>
+  <sakuga-toast id="toast" duration="2600"></sakuga-toast>
+  <noscript><p style="padding:24px;font-family:sans-serif">Kuri butuh JavaScript yang aktif.</p></noscript>
+  <script src="js/vendor/sakuga.bundle.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
